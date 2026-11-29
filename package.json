@@ -5,12 +5,16 @@
   "description": "Videos de marca de Retailers con Remotion",
   "scripts": {
     "dev": "remotion studio",
-    "render": "remotion render RetailersPresentacion out/retailers-presentacion.mp4"
+    "render": "remotion render RetailersPresentacion out/retailers-presentacion.mp4",
+    "subtitular": "node scripts/subtitular.mjs"
   },
   "dependencies": {
+    "@remotion/captions": "^4.0.540",
     "@remotion/cli": "^4.0.540",
     "@remotion/fonts": "^4.0.540",
+    "@remotion/install-whisper-cpp": "^4.0.540",
     "@remotion/media": "^4.0.540",
+    "@remotion/transitions": "^4.0.540",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remotion": "^4.0.540"

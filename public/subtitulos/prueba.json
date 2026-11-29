@@ -1,0 +1,156 @@
+[
+  {
+    "text": "Retailers",
+    "startMs": 110,
+    "endMs": 570,
+    "timestampMs": 280,
+    "confidence": 0.927474
+  },
+  {
+    "text": " convierte",
+    "startMs": 570,
+    "endMs": 1140,
+    "timestampMs": 780,
+    "confidence": 0.913734
+  },
+  {
+    "text": " los",
+    "startMs": 1140,
+    "endMs": 1340,
+    "timestampMs": 1240,
+    "confidence": 0.996641
+  },
+  {
+    "text": " datos",
+    "startMs": 1340,
+    "endMs": 1700,
+    "timestampMs": 1520,
+    "confidence": 0.998492
+  },
+  {
+    "text": " de",
+    "startMs": 1700,
+    "endMs": 1810,
+    "timestampMs": 1760,
+    "confidence": 0.984701
+  },
+  {
+    "text": " consumo",
+    "startMs": 1810,
+    "endMs": 2220,
+    "timestampMs": 2140,
+    "confidence": 0.989451
+  },
+  {
+    "text": " masivo",
+    "startMs": 2220,
+    "endMs": 2660,
+    "timestampMs": 2420,
+    "confidence": 0.878153
+  },
+  {
+    "text": " en",
+    "startMs": 2660,
+    "endMs": 2800,
+    "timestampMs": 2800,
+    "confidence": 0.981029
+  },
+  {
+    "text": " decisiones,",
+    "startMs": 2800,
+    "endMs": 3790,
+    "timestampMs": 3080,
+    "confidence": 0.976362
+  },
+  {
+    "text": " escaneamos",
+    "startMs": 3790,
+    "endMs": 4500,
+    "timestampMs": 3960,
+    "confidence": 0.70597
+  },
+  {
+    "text": " cada",
+    "startMs": 4500,
+    "endMs": 4720,
+    "timestampMs": 4760,
+    "confidence": 0.970413
+  },
+  {
+    "text": " anaquel,",
+    "startMs": 4720,
+    "endMs": 5880,
+    "timestampMs": 5000,
+    "confidence": 0.395739
+  },
+  {
+    "text": " entendemos",
+    "startMs": 5880,
+    "endMs": 6400,
+    "timestampMs": 6060,
+    "confidence": 0.508517
+  },
+  {
+    "text": " cada",
+    "startMs": 6400,
+    "endMs": 6740,
+    "timestampMs": 6720,
+    "confidence": 0.997463
+  },
+  {
+    "text": " SKU",
+    "startMs": 6740,
+    "endMs": 6980,
+    "timestampMs": 7060,
+    "confidence": 0.610121
+  },
+  {
+    "text": " y",
+    "startMs": 6980,
+    "endMs": 7090,
+    "timestampMs": 7440,
+    "confidence": 0.972377
+  },
+  {
+    "text": " llevamos",
+    "startMs": 7090,
+    "endMs": 7750,
+    "timestampMs": 7600,
+    "confidence": 0.996732
+  },
+  {
+    "text": " la",
+    "startMs": 7750,
+    "endMs": 7920,
+    "timestampMs": 8380,
+    "confidence": 0.782532
+  },
+  {
+    "text": " estrategia",
+    "startMs": 7920,
+    "endMs": 8770,
+    "timestampMs": 8620,
+    "confidence": 0.987739
+  },
+  {
+    "text": " hasta",
+    "startMs": 8770,
+    "endMs": 9190,
+    "timestampMs": 9240,
+    "confidence": 0.992913
+  },
+  {
+    "text": " la",
+    "startMs": 9190,
+    "endMs": 9360,
+    "timestampMs": 9400,
+    "confidence": 0.998346
+  },
+  {
+    "text": " tienda.",
+    "startMs": 9360,
+    "endMs": 9920,
+    "timestampMs": 9560,
+    "confidence": 0.993112
+  }
+]

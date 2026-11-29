@@ -4,6 +4,23 @@ import { color, fuente } from "./marca";
 
 export const suave = Easing.bezier(0.16, 1, 0.3, 1);
 
+/**
+ * Formato del video actual. Las escenas se diseñaron en 1080×1920 (vertical);
+ * en cuadrado (1080×1080) y horizontal (1920×1080) hay menos alto, así que se compactan.
+ */
+export const useFormato = () => {
+  const { width, height } = useVideoConfig();
+  const vertical = height > width * 1.2;
+  const horizontal = width > height * 1.2;
+  return {
+    vertical,
+    horizontal,
+    cuadrado: !vertical && !horizontal,
+    /** Margen lateral del contenido */
+    margen: horizontal ? 160 : 90,
+  };
+};
+
 /** 0→1 entre dos frames, con easing suave */
 export const prog = (frame: number, desde: number, dur: number) =>
   interpolate(frame, [desde, desde + dur], [0, 1], {
@@ -76,13 +93,6 @@ export const Etiqueta: React.FC<{ children: React.ReactNode; style?: React.CSSPr
     {children}
   </div>
 );
-
-/** Fade de salida al final de cada escena */
-export const Salida: React.FC<{ dur: number; children: React.ReactNode }> = ({ dur, children }) => {
-  const frame = useCurrentFrame();
-  const o = interpolate(frame, [dur - 12, dur], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  return <AbsoluteFill style={{ opacity: o }}>{children}</AbsoluteFill>;
-};
 
 /** Texto que entra palabra por palabra subiendo desde una máscara */
 export const Revelar: React.FC<{

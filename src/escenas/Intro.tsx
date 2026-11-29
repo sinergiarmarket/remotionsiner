@@ -1,5 +1,5 @@
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { Etiqueta, Fondo, prog } from "../componentes";
+import { Etiqueta, Fondo, prog, useFormato } from "../componentes";
 import { color } from "../marca";
 
 // El isotipo aparece "escaneado": una línea de luz recorre la R y la va revelando
@@ -8,7 +8,8 @@ export const Intro: React.FC = () => {
   const scan = prog(frame, 6, 40); // 0→1 revelado vertical
   const lineaY = scan * 100;
   const texto = prog(frame, 44, 26);
-  const iso = 360;
+  const { vertical } = useFormato();
+  const iso = vertical ? 360 : 300;
   const escala = interpolate(frame, [0, 105], [1.06, 1]);
 
   return (
@@ -47,7 +48,7 @@ export const Intro: React.FC = () => {
           </div>
         </div>
       </AbsoluteFill>
-      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: 220 }}>
+      <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "center", paddingBottom: vertical ? 220 : 90 }}>
         <Etiqueta style={{ opacity: prog(frame, 60, 20) }}>Datos de consumo masivo · Venezuela</Etiqueta>
       </AbsoluteFill>
     </AbsoluteFill>
