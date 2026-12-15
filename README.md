@@ -15,7 +15,7 @@ Videos de marca de **Retailers** hechos con [Remotion](https://www.remotion.dev/
 npm install
 npm run dev      # abre Remotion Studio para previsualizar y editar
 npm run render   # genera out/retailers-presentacion.mp4
-npx remotion render PanelNuevo out/panel-nuevo.mp4
+npm run render:panel   # música + render + volumen final (-14 LUFS)
 ```
 
 ## Estructura
@@ -27,4 +27,4 @@ npx remotion render PanelNuevo out/panel-nuevo.mp4
 - `public/` — logos en SVG y fuentes Geist / Geist Mono (SIL OFL)
 - `src/panel/` — video del panel nuevo; los tiempos salen de la locución
 - `public/panel/` — capturas con marcas, productos, tiendas y personas ya ocultos (`scripts/ocultar.py`). Los originales no se suben.
-- `public/audio/` — locución y efectos de sonido originales (`scripts/sfx.py`)
+- `public/audio/` — locución, música original (`scripts/musica.py`) y efectos de sonido originales (`scripts/sfx.py`)

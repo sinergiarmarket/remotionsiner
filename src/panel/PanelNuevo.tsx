@@ -471,6 +471,8 @@ export const PanelNuevo: React.FC = () => (
       </Sequence>
     ))}
     <Audio src={staticFile("audio/panel-locucion.wav")} />
+    {/* Música original (scripts/musica.py), ya con ducking bajo la voz */}
+    <Audio src={staticFile("audio/panel-musica.wav")} volume={0.32} />
     {sfx.map(([f, nombre, vol], i) => (
       <Sequence key={i} from={f} durationInFrames={60}>
         <Audio src={staticFile(`audio/sfx/${nombre}.wav`)} volume={vol} />

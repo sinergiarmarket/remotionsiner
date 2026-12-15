@@ -5,7 +5,8 @@
   "description": "Videos de marca de Retailers con Remotion",
   "scripts": {
     "dev": "remotion studio",
-    "render": "remotion render RetailersPresentacion out/retailers-presentacion.mp4"
+    "render": "remotion render RetailersPresentacion out/retailers-presentacion.mp4",
+    "render:panel": "python3 scripts/musica.py && remotion render PanelNuevo out/panel-nuevo-mezcla.mp4 && ffmpeg -y -loglevel error -i out/panel-nuevo-mezcla.mp4 -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k out/panel-nuevo.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.540",
