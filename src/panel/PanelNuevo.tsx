@@ -19,19 +19,19 @@ import { acento, color, fuente } from "../marca";
  * tiendas y personas (scripts/ocultar.py); los originales no están en el repo.
  */
 const T = {
-  antes: 113, // "Antes eran…"
-  filtros: 148, // "nueve filtros"
-  tablas: 170, // "tablas interminables"
-  graficos: 208, // "gráficos donde casi todo decía otros"
-  rediseno: 283, // "Así que lo rediseñamos desde cero"
+  antes: 118, // "Antes eran…"
+  filtros: 155, // "nueve filtros"
+  tablas: 174, // "tablas interminables"
+  graficos: 211, // "gráficos donde casi todo decía otros"
+  rediseno: 303, // "Así que lo rediseñamos desde cero"
   ahora: 362, // "Ahora, en tu computadora…"
-  celular: 408, // "…o en tu celular"
-  share: 462, // "share de anaquel"
-  precios: 505, // "precios frente a la competencia"
-  riesgo: 580, // "qué productos están en riesgo"
-  equipo: 627, // "cómo cumple tu equipo en la calle"
-  cierre: 712, // "Retailers. Del dato a la estrategia."
-  demo: 776, // "Pide tu demo en…"
+  celular: 411, // "…o en tu celular"
+  share: 455, // "share de anaquel"
+  precios: 496, // "precios frente a la competencia"
+  riesgo: 573, // "qué productos están en riesgo"
+  equipo: 621, // "cómo cumple tu equipo en la calle"
+  cierre: 697, // "Retailers. Del dato a la estrategia."
+  demo: 771, // "Pide tu demo en…"
 };
 export const DURACION_PANEL = 945;
 
